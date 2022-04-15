@@ -1,1 +1,1 @@
-Welcome to the Joalor64-Engine wiki!
+This is the Guide for Joalor64 Engine!
