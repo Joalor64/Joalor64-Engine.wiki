@@ -5,7 +5,13 @@ The changelog is where recent changes in the engine will be recorded.
 Added:
 * Uhh…everything. This is literally the engine’s release. That’s all lol.
 
-## [V1.0.0e] 2022-4-??
-Added
-* TBA
+## [V1.0.0e-beta] 2022-4-17
+Added:
+* 3 New Difficulties: Noob, Expert and Insane
+* Achievements
+* Winning Icon Support
+* Noob Chart for Test (All other charts are currently unfinished)
+* Improved Insts for Bopeebo and Test
+* Changed Stuff in Project.xml
+* And a tiny bit more.
 
