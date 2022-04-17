@@ -1,5 +1,5 @@
 # Modding
-This engine takes modding one step further with some new mod folders:
+This engine takes modding one step further with winning icon support and some new mod folders:
 * Menu Difficulties
 * Stages
 * Notestyles
@@ -7,7 +7,7 @@ This engine takes modding one step further with some new mod folders:
 * Pixel UI
 
 ## Menu Difficulties
-For your custom menu difficulties, make sure it is in the form of a .png. The file MUST be 314px by 104px. 
+For your custom menu difficulties, make sure it is in the form of a .png. The file MUST be 314 by 104. 
 
 ## Stages
 The stages folder is for when your custom stage needs to be in the path, “mods/images/stages”. 
@@ -27,3 +27,5 @@ Be sure to put your credits in mods/data.
 ## Pixel UI
 Put your custom pixel notes in mods/images/pixelUI.
 
+## Winning Icons
+If you want to give your mod character winnings icons, make sure that the size of name-icon.png is 450 x 150.
