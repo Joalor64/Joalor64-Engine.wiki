@@ -9,8 +9,8 @@ The scripts included in this engine are:
 * Space to V-Pose
 > * No further explanation needed.
 * Ratings during Gameplay
-> * Appears in the top right corner. S+, S, A, B, C, D, F.
+> * Appears in the top right corner. S+, S, A, B, C, D, E, F.
 * Dave and Bambi Styled Icon Bopping
 > * I forgot where I found this, but it wasn’t on the server lol.
 * Rank Screen at the End of a Song
-> * Displays your rank after a song. It counts your Sicks, Goods, Bads, S***s and Misses, along with an S, A, B, C, D or F. Press space AFTER everything is displayed.
+> * Displays your rank after a song. It shows your Sicks, Goods, Bads, S***s and Misses, along with an S, A, B, C, D or F. Press space AFTER everything is displayed.
