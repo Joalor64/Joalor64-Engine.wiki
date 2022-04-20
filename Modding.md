@@ -21,7 +21,7 @@ For the credits, draw your credit icon and put it in mods/images/credits. Then, 
 
 **Heading**
 
-**name::description::**link**::color**
+**name::image::description::**link**::color**
 
 Be sure to put your credits in mods/data.
 
