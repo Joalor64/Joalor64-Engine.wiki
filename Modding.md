@@ -17,13 +17,13 @@ The stages folder is for when your custom stage needs to be in the path, “mods
 Your custom notestyles go in the notestyles folder. 
 
 ## Credits
-For the credits, draw your credit icon and put it in mods/images/credits. Then, put your credits in a .txt file. The format used is:
+For the credits, draw your credit icon and put it in mods/images/credits. Then, create a .txt file for your credits. The format used is:
 
 `Heading`
 
 `name::image::description::link::color`
 
-Be sure to put your credits in mods/data.
+And be sure to put your credits in mods/data.
 
 ## Pixel UI
 Put your custom pixel notes in mods/images/pixelUI.
