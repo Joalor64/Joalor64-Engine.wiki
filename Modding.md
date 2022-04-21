@@ -19,9 +19,9 @@ Your custom notestyles go in the notestyles folder.
 ## Credits
 For the credits, draw your credit icon and put it in mods/images/credits. Then, put your credits in a .txt file. The format used is:
 
-**Heading**
+`Heading`
 
-**name::image::description::**link**::color**
+`name::image::description::link::color`
 
 Be sure to put your credits in mods/data.
 
