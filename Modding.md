@@ -1,5 +1,5 @@
 # Modding
-This engine takes modding one step further with winning icon support and some new mod folders:
+This engine takes modding one step further with some new mod folders:
 * Menu Difficulties
 * Stages
 * Notestyles
@@ -27,9 +27,6 @@ And be sure to put your credits in mods/data.
 
 ## Pixel UI
 Put your custom pixel notes in mods/images/pixelUI.
-
-## Winning Icons
-If you want to give your mod character winnings icons, make sure that the size of name-icon.png is 450 x 150.
 
 ## Main Menu Assets
 Make sure to put your custom Story Mode, Freeplay, Mods, Awards, Credits, Donate or Options assets in mods/images/mainmenu.
