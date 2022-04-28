@@ -16,3 +16,5 @@ The scripts included in this engine are:
 > * Displays your rank after a song. It shows your Sicks, Goods, Bads, S***s and Misses, along with an S, A, B, C, D or F. Press space AFTER everything is displayed.
 * Extra Keys
 > * Credits go to TheZoroForce420 for this script.
+* Combo Counter
+> * Counts your Sicks, Goods, Bads and S***s.
