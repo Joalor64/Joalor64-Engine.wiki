@@ -5,3 +5,11 @@ This was made by these people:
 ![](https://github.com/Joalor64GH/Joalor64-Engine/blob/main/art/logos/j64yt.png?raw=true)
 
 ![](https://github.com/Joalor64GH/Joalor64-Engine/blob/main/art/logos/b404.png?raw=true)
+
+Additional credits go to these guys:
+
+![](https://github.com/Joalor64GH/Joalor64-Engine/blob/main/art/logos/bg.png?raw=true)
+
+![](https://github.com/Joalor64GH/Joalor64-Engine/blob/main/art/logos/hm.png?raw=true)
+
+![](https://github.com/Joalor64GH/Joalor64-Engine/blob/main/art/logos/peds.png?raw=true)
