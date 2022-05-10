@@ -24,6 +24,9 @@ Added:
 * More Credits
 * Latin Alphabet Support
 * Changed a thing in Project.xml
+* Pixel Notesplashes
+* Starting V-Pose
+* Combo Counter
 * And more things I'm too lazy to list.
 
 Removed:
