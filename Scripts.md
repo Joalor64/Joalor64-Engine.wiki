@@ -13,7 +13,7 @@ The scripts included in this engine are:
 * Dave and Bambi Styled Icon Bopping
 > * I forgot where I found this, but it wasn’t on the server lol.
 * Rank Screen at the End of a Song
-> * Displays your rank after a song. It shows your Sicks, Goods, Bads, S***s and Misses, along with an S, A, B, C, D or F. Press space AFTER everything is displayed.
+> * Displays your rank after a song. It shows your Sicks, Goods, Bads, S***s and Misses, along with an S, A, B, C, D or F.
 * Extra Keys
 > * Credits go to TheZoroForce420 for this script.
 * Combo Counter
