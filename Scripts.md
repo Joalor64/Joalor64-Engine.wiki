@@ -18,3 +18,9 @@ The scripts included in this engine are:
 > * Credits go to TheZoroForce420 for this script.
 * Combo Counter
 > * Counts your Sicks, Goods, Bads and S***s.
+* Pixel Notesplashes
+> * When a pixel stage is detected, the script activates.
+* Restore "Combo" Asset
+> * It explains itself.
+* Starting V-Pose
+> * When a song is about to start, Boyfriend does a V-Pose.
