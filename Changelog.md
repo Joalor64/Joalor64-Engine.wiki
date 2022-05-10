@@ -15,11 +15,23 @@ Added:
 * Changed Stuff in Project.xml
 * And a tiny bit more.
 
-## [V1.0.0e] - UNRELEASED
+## [1.0.0e] - 2022-5-9
 Added:
-* TBA
+* New Logo
+* Restored Combo Asset
+* New Default Charting Events
+* A **TON** of State Changes
+* More Credits
+* Latin Alphabet Support
+* Changed a thing in Project.xml
+* And more things I'm too lazy to list.
 
 Removed:
+* Max BPM Capping at 339
+* Winning Icon Support
+
+## [1.1.0] - UNRELEASED
+Added:
 * TBA
 
 
