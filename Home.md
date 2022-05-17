@@ -14,4 +14,7 @@ Additional credits go to these guys:
 
 ![](https://github.com/Joalor64GH/Joalor64-Engine/blob/main/art/logos/peds.png?raw=true)
 
+![](https://github.com/Joalor64GH/Joalor64-Engine/blob/main/art/logos/stilic.png?raw=true)
+
 ![](https://github.com/Joalor64GH/Joalor64-Engine/blob/main/art/logos/weuz.png?raw=true)
+
