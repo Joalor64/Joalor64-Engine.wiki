@@ -46,3 +46,14 @@ haxelib remove linc_luajit
 haxelib git linc_luajit https://github.com/jigsaw-4277821/linc_luajit.git
 
 ```
+6. Open the project in the command line and use this command:
+
+`lime build android -final`
+
+The APK will be generated in this path:
+
+(export/release/android/bin/app/build/outputs/apk/debug)
+
+## Yeah.
+
+That's basically it.
