@@ -17,4 +17,13 @@ Last but not least, if you don't want your mod to be able to run .lua scripts, d
 * [Android Studio](https://developer.android.com/studio)
 * [NDK (r15c)](https://developer.android.com/ndk/downloads/older_releases?hl=fi)
 
-2. Unfinished for now
+2. After downloading, do this:
+* Install JDK
+* Install Android Studio
+* Unzip NDK (No Installation Required)
+
+3. Setup Android Studio
+
+To do this, go to Android Studio itself, and go to (Settings-->Appearance & Behavior-->Android SDK)
+
+Unfinished
