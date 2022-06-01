@@ -2,8 +2,6 @@
 Note: Credit goes to everyone on the Psych Engine Discord Server who made these scripts.
 
 The scripts included in this engine are:
-* Watermark
-> * Appears at the bottom left corner during gameplay.
 * Health Counter
 > * 100% - 0%.
 * Space to V-Pose
