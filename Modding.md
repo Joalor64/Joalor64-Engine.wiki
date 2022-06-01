@@ -11,22 +11,22 @@ This engine takes modding one step further with some new mod folders:
 For your custom menu difficulties, make sure it is in the form of a .png. The file MUST be 314 by 104. 
 
 ## Stages
-The stages folder is for when your custom stage needs to be in the path, “mods/images/stages”. 
+The stages folder is for when your custom stage needs to be in the path, “mods/images/stages” or "mods/my-mod/images/stages". 
 
 ## Notestyles
 Your custom notestyles go in the notestyles folder. 
 
 ## Credits
-For the credits, draw your credit icon and put it in mods/images/credits. Then, create a .txt file for your credits. The format used is:
+For the credits, draw your credit icon and put it in mods/images/credits or mods/my-mod/images/credits. Then, create a .txt file for your credits. The format used is:
 
 `Heading`
 
 `name::image::description::link::color`
 
-And be sure to put your credits in mods/data.
+And be sure to put your credits in mods/data or mods/my-mod/data.
 
 ## Pixel UI
 Put your custom pixel notes in mods/images/pixelUI.
 
 ## Main Menu Assets
-Make sure to put your custom Story Mode, Freeplay, Mods, Awards, Credits, Donate or Options assets in mods/images/mainmenu.
+Make sure to put your custom Story Mode, Freeplay, Mods, Awards, Credits, Donate or Options assets in mods/images/mainmenu or mods/my-mod/images/mainmenu.
