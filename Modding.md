@@ -8,7 +8,7 @@ This engine takes modding one step further with some new mod folders:
 * Main Menu Assets
 
 ## Menu Difficulties
-For your custom menu difficulties, make sure it is in the form of a .png. The file MUST be 314 by 104. 
+For your custom menu difficulties, make sure it is in the form of a .png. The file MUST be 314 by 104. Then, put it in the path "mods/images/menudifficulties" or "mods/my-mod/images/menudifficulties".
 
 ## Stages
 The stages folder is for when your custom stage needs to be in the path, “mods/images/stages” or "mods/my-mod/images/stages". 
@@ -17,7 +17,7 @@ The stages folder is for when your custom stage needs to be in the path, “mods
 Your custom notestyles go in the notestyles folder. 
 
 ## Credits
-For the credits, draw your credit icon and put it in mods/images/credits or mods/my-mod/images/credits. Then, create a .txt file for your credits. The format used is:
+For the credits, draw your credit icon (which MUST be 140x150), then put it in mods/images/credits or mods/my-mod/images/credits. Then, create a .txt file for your credits. The format used is:
 
 `Heading`
 
