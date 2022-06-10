@@ -5,7 +5,7 @@ If you want to build the game yourself or build it with a mod, here's how to do 
 ### Windows / Mac / Linux
 You must have [the most up-to-date version of Haxe](https://haxe.org/download). Seriously, stop using 4.1.5, it misses some stuff.
 
-Follow a Friday Night Funkin' source code compilation tutorial. After you do this, you will need to install LuaJIT.
+Then, follow the [Friday Night Funkin' Source Code Guide](https://gamebanana.com/tuts/13798). After you do this, you will need to install LuaJIT.
 
 To install LuaJIT, put this command in Command Prompt or Powershell: `haxelib git linc_luajit https://github.com/AndreiRudenko/linc_luajit`
 
