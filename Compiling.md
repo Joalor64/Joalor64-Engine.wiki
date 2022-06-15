@@ -18,7 +18,7 @@ Or if you don't want your mod to be able to run .hscript scripts, delete the "HS
 Once the game is compiled, the output will be generated in either of the following paths:
 
 * (export/release/windows/bin)
-* (export/release/mac/bin)
+* (export/release/macos/bin)
 * (export/release/linux/bin)
 
 ### Android (Support for Android will be added soon...)
