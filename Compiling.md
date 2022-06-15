@@ -9,7 +9,17 @@ Then, follow the [Friday Night Funkin' Source Code Guide](https://gamebanana.com
 
 To install LuaJIT, put this command in Command Prompt or Powershell: `haxelib git linc_luajit https://github.com/AndreiRudenko/linc_luajit`
 
+If you get an error about StatePointer when using Lua, run `haxelib remove linc_luajit` in Command Prompt or PowerShell, then re-install linc_luajit.
+
 Last but not least, if you don't want your mod to be able to run .lua scripts, delete the "LUA_ALLOWED" line on Project.xml.
+
+Or if you don't want your mod to be able to run .hscript scripts, delete the "HSCRIPT_ALLOWED" line.
+
+Once the game is compiled, the output will be generated in either of the following paths:
+
+* (export/release/windows/bin)
+* (export/release/mac/bin)
+* (export/release/linux/bin)
 
 ### Android (Support for Android will be added soon...)
 1. Download the following:
