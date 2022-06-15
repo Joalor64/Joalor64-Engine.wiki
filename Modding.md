@@ -1,5 +1,5 @@
 # Modding
-This engine takes modding one step further with some new mod folders:
+This engine takes modding one step further with .hscript support and some new mod folders:
 * Menu Difficulties
 * Stages
 * Notestyles
