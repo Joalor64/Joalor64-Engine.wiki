@@ -15,6 +15,8 @@ Last but not least, if you don't want your mod to be able to run .lua scripts, d
 
 Or if you don't want your mod to be able to run .hscript scripts, delete the "HSCRIPT_ALLOWED" line.
 
+If you want video support on your mod, simply run `haxelib install hxCodec` on a Command Prompt or PowerShell. Otherwise, you can delete the "VIDEOS_ALLOWED" line.
+
 Once the game is compiled, the output will be generated in either of the following paths:
 
 * (export/release/windows/bin)
