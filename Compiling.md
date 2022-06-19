@@ -23,6 +23,12 @@ Once the game is compiled, the output will be generated in either of the followi
 * (export/release/macos/bin)
 * (export/release/linux/bin)
 
+If the game is compiled as a debug build, the output will be generated in either of these paths:
+
+* (export/debug/windows/bin)
+* (export/debug/macos/bin)
+* (export/debug/linux/bin)
+
 ### Android (Support for Android will be added soon...)
 1. Download the following:
 * [JDK](https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html)
@@ -65,6 +71,10 @@ haxelib git linc_luajit https://github.com/jigsaw-4277821/linc_luajit.git
 The APK will be generated in this path:
 
 (export/release/android/bin/app/build/outputs/apk/debug)
+
+If compiled as a debug, the APK will be generated in this path:
+
+(export/debug/android/bin/app/build/outputs/apk/debug)
 
 ## Yeah.
 
