@@ -20,3 +20,5 @@ Additional credits go to these guys:
 
 ![](https://github.com/Joalor64GH/Joalor64-Engine/blob/main/art/logos/weuz.png?raw=true)
 
+![](https://github.com/Joalor64GH/Joalor64-Engine/blob/main/art/logos/edgy.png?raw=true)
+
