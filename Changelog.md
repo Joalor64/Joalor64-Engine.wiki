@@ -60,5 +60,6 @@ Scrapped:
 * Crash Dialogue
 * Score Text Color Change
 * Long Health Bar
+* Mirror Mode
 
 
