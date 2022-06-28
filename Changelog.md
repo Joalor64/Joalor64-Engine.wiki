@@ -62,4 +62,11 @@ Scrapped:
 * Long Health Bar
 * Mirror Mode
 
-
+## [1.1.1] - 2022-6-28
+Added:
+* Re-added the Notestyles folder
+* Watermark in Title State
+* Changed one thing in Project.xml
+* Updated Tasks for VS. Code
+* Bugfix String for Main menu
+* Some Missing Credits
