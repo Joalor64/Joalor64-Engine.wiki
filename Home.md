@@ -8,7 +8,7 @@ This was made by these people:
 
 Additional credits go to these guys:
 
-![](https://github.com/Joalor64GH/Joalor64-Engine/blob/main/art/logos/bg.png?raw=true)
+![](https://github.com/Joalor64GH/Joalor64-Engine/blob/main/art/logos/bgnew.png?raw=true)
 
 ![](https://github.com/Joalor64GH/Joalor64-Engine/blob/main/art/logos/hm.png?raw=true)
 
