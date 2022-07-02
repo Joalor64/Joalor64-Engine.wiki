@@ -70,3 +70,7 @@ Added:
 * Updated Tasks for VS. Code
 * Bugfix String for Main menu
 * Some Missing Credits
+
+## [1.2.0] - UNRELEASED
+Added:
+* TBA
