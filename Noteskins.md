@@ -1,5 +1,5 @@
 # Noteskins Guide
-So far, there are 10 noteskins.
+So far, there are 14 noteskins.
 
 * Ash
 * Circle
