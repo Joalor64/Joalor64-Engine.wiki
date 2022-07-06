@@ -2,7 +2,6 @@
 This engine takes modding one step further with .hscript support and some new mod folders:
 * Menu Difficulties
 * Stages
-* Notestyles
 * Credits
 * Pixel UI
 * Main Menu Assets
