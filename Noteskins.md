@@ -2,6 +2,9 @@
 So far, there are 10 noteskins.
 
 * Ash
+* Circle
+* Delta
+* DDR
 * Gold
 * Green to Purple
 * Jasper
@@ -10,6 +13,7 @@ So far, there are 10 noteskins.
 * Rainbow
 * Ruby
 * Sapphire
+* Soft-Bright
 * WASD
 
 And this is the guide to how they should be used.
