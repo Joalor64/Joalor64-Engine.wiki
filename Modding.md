@@ -17,9 +17,6 @@ If you want to make your own stage, I suggest using either of these tools:
 * [Stage Editor](https://gamebanana.com/tools/8847)
 * [Stage Editor (LUA)](https://gamebanana.com/tools/9659)
 
-## Notestyles
-Your custom notestyles go in "mods/images/notestyles" or "mods/my-mod/images/notestyles". 
-
 ## Credits
 For the credits, draw your credit icon (which MUST be 140x150), then put it in "mods/images/credits" or "mods/my-mod/images/credits". Then, create a .txt file for your credits. The format used is:
 
