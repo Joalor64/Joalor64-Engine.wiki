@@ -71,6 +71,13 @@ Added:
 * Bugfix String for Main menu
 * Some Missing Credits
 
-## [1.2.0] - UNRELEASED
+## [1.2.0] - 2022-7-6
 Added:
-* TBA
+* Extension Webm
+* Systools
+* Debug Workflow
+* New Stages for Weeks 3, 5 and 6
+* Rain Script (By me!!!)
+* Noteskins
+* Replay System
+* And just a tiny bit more.
