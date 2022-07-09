@@ -81,3 +81,7 @@ Added:
 * Noteskins
 * Replay System
 * And just a tiny bit more.
+
+## [1.3.0] - UNRELEASED 
+Added:
+* TBA
