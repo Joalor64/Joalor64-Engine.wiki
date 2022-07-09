@@ -11,6 +11,8 @@ To install LuaJIT, put this command in Command Prompt or Powershell: `haxelib gi
 
 If you get an error about StatePointer when using Lua, run `haxelib remove linc_luajit` in Command Prompt or PowerShell, then re-install linc_luajit.
 
+After that, install every dependency required for this thing to run.
+
 Last but not least, if you don't want your mod to be able to run .lua scripts, delete the "LUA_ALLOWED" line on Project.xml.
 
 Or if you don't want your mod to be able to run .hscript scripts, delete the "HSCRIPT_ALLOWED" line.
