@@ -12,7 +12,7 @@ For your custom menu difficulties, make sure it is in the form of a .png. The fi
 ## Stages
 The stages folder is for when your custom stage needs to be in the path, “mods/images/stages” or "mods/my-mod/images/stages".
 
-If you want to make your own stage, I suggest using either of these tools:
+If you want to make your own stage, I suggest using the in-game stage editor, or either of these tools:
 * [Stage Editor](https://gamebanana.com/tools/8847)
 * [Stage Editor (LUA)](https://gamebanana.com/tools/9659)
 
