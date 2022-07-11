@@ -8,4 +8,4 @@ Simple answer: Yes.
 ## "What about HTML5 or Android?" <img height=40 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" /><img height=40 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-plain.svg" />
 Of course you can.
 However, for those of you porters who don't give credit, **GIVE CREDIT GODDAMMIT**
-Also, if you're an android porter, you might have a chance to help me in Update 1.2.0.
+Also, if you're an android porter, you might have a chance to help me in Update 1.3.0.
