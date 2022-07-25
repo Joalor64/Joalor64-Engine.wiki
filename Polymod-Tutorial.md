@@ -19,4 +19,4 @@ In `_polymod_meta.json`, you can define the mod name, the name of the author, et
 
 Now, about `_polymod_icon.png`, it's just a simple .png icon for the mod. Just keep in mind that whatever image it is, it will always be squishes into a 150 by 150 resolution. So a 1:1 aspect ratio is recommended for your image.
 
-So now, what do you after all that you may ask? I don't know. But, I'll let you know when I improve this and you can go further in this process. 
+So now, what do you after all that you may ask? I don't know. But, I'll let you know when this is improved and you can go further in this process. 
