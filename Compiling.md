@@ -7,7 +7,7 @@ You must have [the most up-to-date version of Haxe](https://haxe.org/download). 
 
 Then, follow the [Friday Night Funkin' Source Code Guide](https://gamebanana.com/tuts/13798). After you do this, you will need to install LuaJIT.
 
-To install LuaJIT, put this command in Command Prompt or Powershell: `haxelib git linc_luajit https://github.com/AndreiRudenko/linc_luajit`
+To install LuaJIT, put this command in Command Prompt or Powershell: `haxelib git linc_luajit https://github.com/nebulazorua/linc_luajit`
 
 If you get an error about StatePointer when using Lua, run `haxelib remove linc_luajit` in Command Prompt or PowerShell, then re-install linc_luajit.
 
@@ -18,6 +18,8 @@ Last but not least, if you don't want your mod to be able to run .lua scripts, d
 Or if you don't want your mod to be able to run .hscript scripts, delete the "HSCRIPT_ALLOWED" line.
 
 If you want video support on your mod, simply run `haxelib install hxCodec` on a Command Prompt or PowerShell. Otherwise, you can delete the "VIDEOS_ALLOWED" line.
+
+If you don't want MP3 or WAV support, remove the "MP3_ALLOWED" and "WAV_ALLOWED" lines.
 
 Once the game is compiled, the output will be generated in either of the following paths:
 
