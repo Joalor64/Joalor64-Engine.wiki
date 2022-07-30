@@ -33,53 +33,6 @@ If the game is compiled as a debug build, the output will be generated in either
 * (export/debug/macos/bin)
 * (export/debug/linux/bin)
 
-### Android (Support for Android will be added soon...)
-1. Download the following:
-* [JDK](https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html)
-* [Android Studio](https://developer.android.com/studio)
-* [NDK (r15c)](https://developer.android.com/ndk/downloads/older_releases?hl=fi)
-
-2. After downloading, do the following:
-* Install JDK
-* Install Android Studio
-* Unzip NDK (No Installation Required)
-
-3. Setup Android Studio
-
-To do this, go to Android Studio itself, and go to (Settings ->Appearance & Behavior->System Settings->Android SDK).
-![andr](https://user-images.githubusercontent.com/59097731/104179652-44346000-541d-11eb-8ad1-1e4dfae304a8.PNG)
-![andr2](https://user-images.githubusercontent.com/59097731/104179943-a9885100-541d-11eb-8f69-7fb5a4bfdd37.PNG)
-
-4. In Command Prompt or Powershell, run the command `lime setup android`.
-
-As seen in the screenshot below, you should use JDK. Not JRE.
-![lime](https://user-images.githubusercontent.com/59097731/104179268-9e80f100-541c-11eb-948d-a00d85317b1a.PNG)
-
-5. Install extension-androidtools, extension-videoview and replace the linc_luajit.
-
-To install, open up Command Prompt or Powershell and type the following:
-```cmd
-haxelib git extension-androidtools https://github.com/jigsaw-4277821/extension-androidtools.git
-
-haxelib git extension-videoview https://github.com/jigsaw-4277821/extension-videoview.git
-
-haxelib remove linc_luajit
-
-haxelib git linc_luajit https://github.com/jigsaw-4277821/linc_luajit.git
-
-```
-6. Open the project in the command line and use this command:
-
-`lime build android -final`
-
-The APK will be generated in this path:
-
-(export/release/android/bin/app/build/outputs/apk/debug)
-
-If compiled as a debug, the APK will be generated in this path:
-
-(export/debug/android/bin/app/build/outputs/apk/debug)
-
 ## Yeah.
 
 That's basically it.
