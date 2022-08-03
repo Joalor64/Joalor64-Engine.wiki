@@ -27,7 +27,7 @@ Joalor64 Engine's ModCore is powered by [Polymod](https://github.com/larsiusprim
 
 Here's an example mod by [Master Eric](https://twitter.com/EliteMasterEric) > [here](https://github.com/EnigmaEngine/ModCore-Tricky-Mod) <
 
-### Asset Replacements.
+### Asset Replacements
 
 Asset replacements are simple; just place the assets in the relevant subfolder.
 
