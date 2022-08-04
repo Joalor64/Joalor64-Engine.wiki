@@ -1,20 +1,25 @@
 # Noteskins Guide
-So far, there are 14 noteskins.
+So far, there are 19 noteskins.
 
 * Ash
 * Circle
+* COOM
 * Delta
 * DDR
 * Gold
 * Green to Purple
 * Jasper
 * **LEAN**
+* Majin
 * Mordecai
 * Rainbow
+* Retro
 * Ruby
 * Sapphire
 * Soft-Bright
+* Tabi
 * WASD
+* X Event
 
 And this is the guide to how they should be used.
 
