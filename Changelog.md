@@ -105,3 +105,11 @@ Added:
 * Extra Plugins for hxCodec
 * More Noteskins
 * And more!
+
+## [1.4.0b-HOTFIX] - 2022-8-12
+Added:
+* Simply Prevented the Outdated Screen from Showing Up
+
+## [1.4.0] - UNRELEASED
+Added:
+* TBA
