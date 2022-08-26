@@ -37,4 +37,4 @@ There's currently no notesplashes or rating/combo popups when using extra keys, 
 Also if you're on the latest build from GitHub, copyX is disabled cuz of note directions so idk if notes might sometimes glitch out idk lol.
 
 ## One More Thing
-Credits go to [TheZoroForce420](https://gamebanana.com/members/1708748) for this script.
+Credits go to [TheZoroForce240](https://gamebanana.com/members/1708748) for this script.
