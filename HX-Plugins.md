@@ -72,4 +72,6 @@ class RunningTankman extends DynamicSprite {
     }
 }
 ```
+To get it to run, simply enter its filename in the text file called, "classes.txt".
+
 It's as simple as that.
