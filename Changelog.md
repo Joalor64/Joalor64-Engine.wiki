@@ -118,3 +118,10 @@ Added:
 * Windows-Exclusive Python Support
 * Renamed the Executable Files
 * And some more stuff.
+
+## [1.4.1] - 2022-8-26
+Added:
+* Fully Compatible Hscript Support
+* Crossfades
+* Fixed a thing in OutdatedState
+* And just a bit more.
