@@ -1,7 +1,7 @@
 # Planned Features
 This is where features are planned for this engine.
 
-* [ ] HX Stages Support.
+* [X] HX Stages Support. **[Completed]**
 * [ ] Template Files.
 * [ ] Making the freeplay and pause menu move in a disc-like motion similar to dnb lol.
 
