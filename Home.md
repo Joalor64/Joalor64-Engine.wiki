@@ -37,3 +37,5 @@ Additional credits go to these guys:
 ![](https://github.com/Joalor64GH/Joalor64-Engine/blob/main/art/logos/yc29.png?raw=true)
 
 ![](https://github.com/Joalor64GH/Joalor64-Engine/blob/main/art/logos/eav.png?raw=true)
+
+![](https://github.com/Joalor64GH/Joalor64-Engine/blob/main/art/logos/mh.png?raw=true)
