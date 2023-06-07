@@ -152,3 +152,7 @@ Added:
 * Lua Lib Example
 * Lots of Code from Vixtin Engine
 * And some more things.
+
+## [1.5.2] - UNRELEASED
+Added:
+* TBA
