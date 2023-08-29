@@ -2,8 +2,6 @@
 Note: Credit goes to everyone on the Psych Engine Discord Server who made these scripts.
 
 The scripts included in this engine are:
-* Watermark
-> * Appears at the bottom left corner during gameplay.
 * Debug Keys
 > * During a song, press F1, F2, F3, F4, F5, F6, F7, F8 or F9 for a surprise.
 * Health Counter
